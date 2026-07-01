@@ -1,0 +1,39 @@
+server {
+    listen 443 ssl;
+    server_name hisobnoma.uz www.hisobnoma.uz;
+
+    ssl_certificate     /etc/letsencrypt/live/hisobnoma.uz/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/hisobnoma.uz/privkey.pem;
+    ssl_protocols       TLSv1.2 TLSv1.3;
+    ssl_ciphers         HIGH:!aNULL:!MD5;
+
+    # ─── CORS HEADERS (allowed in server context) ───
+    add_header Access-Control-Allow-Origin  "*"   always;
+    add_header Access-Control-Allow-Methods "GET, POST, PUT, DELETE, OPTIONS" always;
+    add_header Access-Control-Allow-Headers "Content-Type, Authorization"     always;
+    add_header Access-Control-Allow-Credentials "true"                       always;
+
+    # ─── PRE-FLIGHT REQUEST ───
+    if ($request_method = OPTIONS) {
+        return 204;
+    }
+
+    # === /login SPA ===
+    location ^~ /login/ {
+        alias /home/emirate/hisobnoma-test-prod/dist/;
+        index  index.html;
+        try_files $uri $uri/ /index.html;
+    }
+    location = /login {
+        return 302 /login/;
+    }
+
+    # === main SPA ===
+    location / {
+        root   /home/emirate/dist;
+        index  index.html;
+        try_files $uri $uri/ /index.html;
+    }
+
+    error_page 404 /index.html;
+}

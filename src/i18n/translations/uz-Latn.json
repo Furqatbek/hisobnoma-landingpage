@@ -1,0 +1,252 @@
+{
+  "nav": {
+    "aboutUs": "Biz haqimizda",
+    "pricing": "Narxlar",
+    "contacts": "Aloqa",
+    "requestDemo": "Demo talabi"
+  },
+  "hero": {
+    "title": "Ombor Boshqaruvini Optimallashtiring",
+    "subtitle": "Samarali ombor va biznes uchun real vaqt rejimida qulay va aniq mahsulot hisoboti",
+    "cta": {
+      "primary": "Boshlash",
+      "secondary": "Videoni ko‘rish"
+    },
+    "stats": {
+      "inventory": {
+        "label": "Inventarizatsiya aniqligi"
+      },
+      "processing": {
+        "label": "Qayta ishlash tezligi"
+      },
+      "efficiency": {
+        "label": "Samaradorlik o‘sishi"
+      },
+      "revenue": {
+        "label": "Daromadni oshirish"
+      }
+    }
+  },
+  "features": {
+    "title": "Farq Yaratadigan Xususiyatlar",
+    "subtitle": "Omboringiz va biznesingiz uchun oddiy va kuchli vositalar",
+    "list": {
+      "tracking": {
+        "title": "Real Vaqtli Kuzatuv",
+        "description": "Inventarizatsiya yangilanishlari va bildirishnomalar darhol yetkaziladi"
+      },
+      "forecasting": {
+        "title": "Moslashuvchan Rejalashtirish",
+        "description": "Aniq buyurtmalar uchun zaxiralar va talablarni tahlil qilish"
+      },
+      "integration": {
+        "title": "Tayyor Yechim",
+        "description": "Murakkab sozlamalarsiz tezkor ulanish"
+      },
+      "automation": {
+        "title": "Jarayonlarni Avtomatlashtirish",
+        "description": "Xatolarni kamaytirish va ish tezligini oshirish"
+      }
+    }
+  },
+  "idealCustomer": {
+    "title": "Bizning SaaS Ombor Platformamiz Siz Uchun Mosmi?",
+    "subtitle": "Bizning platformamiz har qanday biznes hajmi uchun omborni samarali boshqarish va operatsiyalarni optimallashtirishga qanday yordam berishini bilib oling.",
+    "profiles": {
+      "ecommerce": {
+        "title": "E-commerce Bizneslari",
+        "description": "Inventarizatsiya ehtiyojlari o‘sayotgan va kengayishni istagan kompaniyalar uchun ideal"
+      },
+      "retail": {
+        "title": "Chakana Savdo Tarmoqlari",
+        "description": "Katta chakana sotuvchilar uchun ombor jarayonlarini soddalashtirish bo‘yicha optimal yechim"
+      },
+      "distribution": {
+        "title": "Taqsimot Markazlari",
+        "description": "Taqdimot zanjiri va logistika jarayonlarini takomillashtirishga yo‘naltirilgan kompaniyalar uchun mo‘ljallangan"
+      },
+      "startups": {
+        "title": "Rivojlanayotgan Startaplar",
+        "description": "Yangi kompaniyalar uchun kengayishga tayyor arzon yechimlar"
+      }
+    },
+    "cta": "Bugun boshlang"
+  },
+  "requestDemoModal": {
+    "title": "Demo Talab Qilish",
+    "closeButtonAria": "Modal oynani yopish",
+    "form": {
+      "labels": {
+        "name": "Ism *",
+        "email": "Elektron pochta *",
+        "company": "Kompaniya nomi",
+        "phone": "Telefon raqami"
+      },
+      "placeholders": {
+        "name": "Ismingizni kiriting",
+        "email": "Elektron pochtangizni kiriting",
+        "company": "Kompaniya nomini kiriting",
+        "phone": "Telefon raqamingizni kiriting"
+      },
+      "errors": {
+        "name": "Iltimos, ismingizni kiriting",
+        "email": "Iltimos, to‘g‘ri email kiriting"
+      },
+      "submitButton": {
+        "default": "So‘rov yuborish",
+        "loading": "Yuborilmoqda..."
+      }
+    },
+    "status": {
+      "success": {
+        "title": "Qiziqishingiz uchun rahmat!",
+        "message": "Tez orada siz bilan bog‘lanamiz."
+      },
+      "error": {
+        "message": "Xatolik yuz berdi. Keyinroq qayta urinib ko‘ring."
+      }
+    }
+  },
+  "benefitsSection": {
+    "title": "Bizning SaaS Ombor Platformamiz Sizga Nima Beradi",
+    "subtitle": "Ilg‘or texnologiyalar yordamida ombor operatsiyalarini transformatsiya qiling va maksimal samaradorlikka erishing",
+    "benefits": {
+      "efficiency": {
+        "title": "Oshirilgan samaradorlik",
+        "description": "Ombor jarayonlarini avtomatlashtirish va qo‘l mehnatini 75% gacha qisqartirish"
+      },
+      "tracking": {
+        "title": "Real vaqtli kuzatuv",
+        "description": "99.9% aniq zaxira ma’lumotlari bilan har doim xabardor bo‘ling"
+      },
+      "fulfillment": {
+        "title": "Tez buyurtma bajarish",
+        "description": "Buyurtmalarni qayta ishlash vaqtini soatlardan daqiqalarga qisqartirish"
+      },
+      "costSavings": {
+        "title": "Xarajatlarni tejash",
+        "description": "Operatsion xarajatlarni 40% gacha kamaytirish"
+      },
+      "scalability": {
+        "title": "Kengayish imkoniyati",
+        "description": "Ombor sig‘imiga cheklovlarsiz biznesingizni rivojlantirish"
+      }
+    },
+    "cta": "Amalda ko‘rish"
+  },
+  "pricingSection": {
+    "title": "Oddiy va Shaffof Narxlar",
+    "subtitle": "Biznesingizga eng mos tarifni tanlang",
+    "billingOptions": {
+      "monthly": "Oylik",
+      "annual": "Yillik",
+      "discount": "Yillik to‘lovda 2 oy bepul! 🎉"
+    },
+    "plans": [
+      {
+        "name": "Bazaviy",
+        "monthlyPrice": "49",
+        "features": [
+          "Real vaqtli inventarizatsiya",
+          "Bazaviy analitika",
+          "Email qo‘llab-quvvatlash",
+          "1 ta ombor joylashuvi"
+        ]
+      },
+      {
+        "name": "Professional",
+        "monthlyPrice": "149",
+        "popular": true,
+        "features": [
+          "Bazaviy tarifdagi barcha imkoniyatlar",
+          "AI asosidagi prognozlash",
+          "Ustuvor qo‘llab-quvvatlash",
+          "5 ta ombor joylashuvi"
+        ]
+      },
+      {
+        "name": "Korporativ",
+        "monthlyPrice": "499",
+        "features": [
+          "Professional tarifdagi barcha imkoniyatlar",
+          "Moslashtirilgan integratsiyalar",
+          "Shaxsiy menejer",
+          "Cheksiz ombor joylashuvi"
+        ]
+      }
+    ],
+    "labels": {
+      "mostPopular": "Eng mashhur",
+      "perMonth": "oyiga",
+      "perYear": "yiliga",
+      "savePerYear": "Yiliga {amount} tejang",
+      "getStarted": "Boshlash"
+    }
+  },
+  "faq": {
+    "faq_title": "Ko‘p Beriladigan Savollar",
+    "faq_subtitle": "Savollaringiz bormi? Bizda javoblar bor",
+    "faqs": [
+      {
+        "question": "AI asosidagi prognozlash tizimi qanday ishlaydi?",
+        "answer": "Bizning AI tizimimiz tarixiy ma’lumotlar, bozor tendentsiyalari va mavsumiy naqshlarni tahlil qilib, talabni aniq prognozlash va zaxiralarni optimallashtiradi."
+      },
+      {
+        "question": "Mavjud ERP tizimim bilan integratsiya qila olamanmi?",
+        "answer": "Ha, bizning platformamiz asosiy ERP tizimlari bilan API orqali integratsiyalashadi. Jamoamiz sizga sozlashda yordam beradi."
+      },
+      {
+        "question": "Qanday qo‘llab-quvvatlash xizmatlarini taklif qilasiz?",
+        "answer": "Biz 24/7 texnik qo‘llab-quvvatlash, korporativ mijozlar uchun shaxsiy menejer va batafsil hujjatlarni taqdim etamiz."
+      }
+    ]
+  },
+  "footer": {
+    "company_name": "Hisobnoma",
+    "company_description": "AI asosidagi ombor operatsiyalaridagi inqilob",
+    "sections": {
+      "product": "Mahsulot",
+      "company": "Kompaniya",
+      "connect": "Aloqa"
+    },
+    "links": {
+      "features": "Xususiyatlar",
+      "pricing": "Narxlar",
+      "careers": "Ish o‘rinlari",
+      "contact": "Biz bilan bog‘lanish"
+    },
+    "copyright": "© 2024 Hisobnoma. Barcha huquqlar himoyalangan."
+  },
+
+  "contact": {
+    "title": "Biz bilan bog'laning",
+    "description": "Savollaringiz bormi yoki ko'proq bilishni xohlaysizmi? Biz sizdan eshitishni xohlaymiz.",
+    "phone": "Telefon",
+    "telegram": "Telegram",
+    "address": "Manzil",
+    "connect": "Biz bilan bog'laning",
+    "form": {
+      "title": "Bizga xabar yuboring",
+      "name": "Ism",
+      "email": "Elektron pochta",
+      "subject": "Mavzu",
+      "message": "Xabar",
+      "namePlaceholder": "Ismingiz",
+      "emailPlaceholder": "sizning.email@example.com",
+      "subjectPlaceholder": "Qanday yordam bera olamiz?",
+      "messagePlaceholder": "Xabaringizni shu yerga yozing...",
+      "submit": "Xabar yuborish",
+      "errors": {
+        "name": "Ism kiritilishi shart",
+        "email": "Elektron pochta kiritilishi shart",
+        "invalidEmail": "Elektron pochta formati noto‘g‘ri",
+        "subject": "Mavzu kiritilishi shart",
+        "message": "Xabar kiritilishi shart"
+      },
+      "status": {
+        "success": "Xabar muvaffaqiyatli yuborildi!",
+        "error": "Xabar yuborishda xatolik yuz berdi. Iltimos, qayta urinib ko'ring."
+      }
+    }
+  }
+}
